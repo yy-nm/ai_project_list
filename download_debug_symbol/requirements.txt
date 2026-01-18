@@ -1,0 +1,17 @@
+# 调试符号下载工具依赖
+# 使用系统Python环境：pip install -r requirements.txt
+
+# ELF文件解析
+pyelftools>=0.30
+
+# HTTP请求和debuginfod客户端
+requests>=2.31.0
+
+# 进度显示
+tqdm>=4.66.0
+
+# 彩色输出
+colorama>=0.4.6
+
+# 命令行参数解析
+argparse>=1.4.0  # Python标准库，这里列出作为文档

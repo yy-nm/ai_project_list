@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list:*)",
+      "Bash(openspec validate:*)",
+      "Bash(python3:*)",
+      "WebSearch",
+      "WebFetch(domain:debuginfod.ubuntu.com)",
+      "WebFetch(domain:ubuntu.com)",
+      "Skill(openspec:archive)",
+      "Bash(openspec archive add-debug-symbol-downloader:*)"
+    ]
+  }
+}

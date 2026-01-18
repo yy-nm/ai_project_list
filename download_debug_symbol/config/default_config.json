@@ -1,0 +1,14 @@
+{
+  "debuginfod_servers": [
+    "https://debuginfod.debian.net/",
+    "https://debuginfod.archlinux.org/",
+    "https://debuginfod.elfutils.org/"
+  ],
+  "max_retries": 3,
+  "timeout": 30,
+  "output_dir": "./debug_symbols",
+  "recursive_depth": 3,
+  "verify_symbols": true,
+  "parallel_downloads": 1,
+  "notes": "Ubuntu 24.04 用户：Debian debuginfod 服务器可能提供兼容的调试符号。如需 Ubuntu 专用服务器，请自行配置。"
+}

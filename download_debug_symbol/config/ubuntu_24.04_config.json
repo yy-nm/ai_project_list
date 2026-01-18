@@ -1,0 +1,32 @@
+{
+  "debuginfod_servers": [
+    "https://debuginfod.debian.net/",
+    "https://debuginfod.archlinux.org/"
+  ],
+  "max_retries": 3,
+  "timeout": 30,
+  "output_dir": "./debug_symbols",
+  "recursive_depth": 3,
+  "verify_symbols": true,
+  "parallel_downloads": 1,
+  "description": "Ubuntu 24.04 专用配置",
+  "notes": [
+    "Ubuntu 24.04 基于 Debian，因此 Debian debuginfod 服务器通常提供兼容的调试符号。",
+    "如果找不到特定 Ubuntu 包的调试符号，可以尝试手动从 Ubuntu ddebs 仓库下载。",
+    "要添加自定义服务器，请修改 debuginfod_servers 数组。"
+  ],
+  "alternative_sources": [
+    {
+      "type": "ddebs",
+      "description": "Ubuntu 调试符号仓库",
+      "url": "http://ddebs.ubuntu.com",
+      "usage": "手动下载 .ddeb 包并提取调试符号"
+    },
+    {
+      "type": "launchpad",
+      "description": "Ubuntu 软件包构建系统",
+      "url": "https://launchpad.net/ubuntu",
+      "usage": "查找特定版本的软件包构建"
+    }
+  ]
+}
